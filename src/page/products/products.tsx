@@ -1,4 +1,4 @@
-import { Button } from "./../components/ui/button"
+import { Button } from "../../components/ui/button"
 import { ShoppingCart } from "lucide-react"
 
 export default function ProductsPage() {
@@ -13,7 +13,7 @@ export default function ProductsPage() {
     {
       name: "Elegant Summer Dress",
       price: 85,
-      category: "Women",
+      category: "Man",
       image:
         "https://i.pinimg.com/1200x/14/9b/1e/149b1eddcc91c1f68915591e42a819d7.jpg",
     },
@@ -51,7 +51,6 @@ export default function ProductsPage() {
         <div className="flex flex-wrap gap-4 justify-center mb-10">
           <Button variant="outline" className="rounded-full">All</Button>
           <Button variant="outline" className="rounded-full">Men</Button>
-          <Button variant="outline" className="rounded-full">Women</Button>
           <Button variant="outline" className="rounded-full">Shoes</Button>
           <Button variant="outline" className="rounded-full">Accessories</Button>
         </div>

@@ -1,4 +1,4 @@
-import { Button } from "./../components/ui/button"
+import { Button } from "../../components/ui/button"
 import {
   Card,
   CardAction,
@@ -7,17 +7,17 @@ import {
   CardFooter,
   CardHeader,
   CardTitle,
-} from "./../components/ui/card"
-import { Input } from "./../components/ui/input"
-import { Label } from "./../components/ui/label" 
+} from "../../components/ui/card"
+import { Input } from "../../components/ui/input"
+import { Label } from "../../components/ui/label" 
 
-export function Login() {
+export function SignUp() {
   return (
     <div className="w-full flex items-center justify-center   min-h-[100vh]">
 
       <Card className="w-full max-w-sm">
       <CardHeader>
-        <CardTitle>Login to your account</CardTitle>
+        <CardTitle>SignUp to your account</CardTitle>
         <CardDescription>
           Enter your email below to login to your account
         </CardDescription>
@@ -28,6 +28,15 @@ export function Login() {
       <CardContent>
         <form>
           <div className="flex flex-col gap-6">
+            <div className="grid gap-2">
+              <Label htmlFor="email">User  Name</Label>
+              <Input
+                id="email"
+                type="email"
+                placeholder="Enter your username"
+                required
+              />
+            </div>
             <div className="grid gap-2">
               <Label htmlFor="email">Email</Label>
               <Input
@@ -54,10 +63,10 @@ export function Login() {
       </CardContent>
       <CardFooter className="flex-col gap-2">
         <Button type="submit" className="w-full">
-          Login
+          SignUp
         </Button>
         <Button variant="outline" className="w-full">
-          Login with Google
+          SignUp with Google
         </Button>
       </CardFooter>
     </Card>

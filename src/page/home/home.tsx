@@ -1,6 +1,8 @@
-import CategoryPage from "../../compnants/category"
-import { HeroSection } from "../../compnants/HeroSection"
-import ProductsPage from "../../compnants/products"
+
+import { HeroSection } from "./HeroSection"
+
+import CategoryPage from "../Category/category"
+import ProductsPage from "../products/products"
 
 
 const Home = () => {

@@ -3,22 +3,24 @@ import { createBrowserRouter,Outlet } from "react-router-dom";
 
 
 
-import { Header } from "../compnants/header"
-import { Footer } from "../compnants/foorter";
-import ProductsPage from "../compnants/products";
-import { LogIn } from "lucide-react";
-import { HeroSection } from "../compnants/HeroSection";
-import { Login } from "../page/login";
-import CategoryPage from "../compnants/category";
-import AboutPage from "../compnants/AboutPage";
-import Home from "../page/home/home";
+
+import { Login } from "../page/loginpage/login";
+
+
+import Home from "../home/home";
+import AboutPage from "@/page/About/AboutPage";
+import CategoryPage from "@/page/Category/category";
+import { Header } from "@/compnants/Utlits/header";
+import { Footer } from "@/compnants/Utlits/foorter";
+import { SignUp } from "@/page/loginpage/SignUp";
+import ProductsPage from "@/page/products/products";
 
 const Router=()=>{
     return(
         <div>
-<div><Header/></div>
+<Header/>
 <Outlet/>
-<div><Footer/></div>
+<Footer/>
         </div>
     )
 }
@@ -52,6 +54,10 @@ export const router=createBrowserRouter([
            {
             path:'/login',
             element:<Login/>
+         },
+           {
+            path:'/signup',
+            element:<SignUp/>
          },
     ]
 }

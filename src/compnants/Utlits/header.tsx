@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom"
-import { Button } from "./../components/ui/button"
+import { Button } from "../../components/ui/button"
 import { ShoppingBag } from "lucide-react"
 
 export function Header() {
@@ -52,7 +52,7 @@ export function Header() {
           <Link to={"/login"}>
               <Button
             variant="ghost"
-            className="hidden md:inline-flex text-gray-700 hover:text-purple-600"
+            className="hidden md:inline-flex text-gray-700 hover:text-purple-500"
           >
             Login
           </Button>
